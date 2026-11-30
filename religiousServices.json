@@ -1538,5 +1538,35 @@
         "description": "Vigilia. Preparación de la Coronación Canónica",
         "president": null,
         "musicalAccompaniment": null
+    },
+    {
+        "date": "2026-12-06T19:00:00+01:00",
+        "startTime": "19:00",
+        "category": "triduum",
+        "place": 1,
+        "organizers": [3],
+        "description": "Triduo de la Coronación Canónica de Nuestra Madre la Virgen de la Amargura. Pregón y Eucaristía.",
+        "president": "D. David Pérez Gutiérrez, Consiliario para las Cofradías",
+        "musicalAccompaniment": "Coro de voces graves San Alfonso de Zamora"
+    },
+    {
+        "date": "2026-12-07T19:00:00+01:00",
+        "startTime": "19:00",
+        "category": "triduum",
+        "place": 1,
+        "organizers": [3],
+        "description": "Triduo de la Coronación Canónica de Nuestra Madre la Virgen de la Amargura. Proclamación de padrinos y Eucaristía.",
+        "president": "D. Lázaro Merino, Abad de la Cofradía",
+        "musicalAccompaniment": "Almuenza, grupo Folk Viejo Castillo"
+    },
+    {
+        "date": "2026-12-08T10:00:00+01:00",
+        "startTime": "10:00",
+        "category": "triduum",
+        "place": 1,
+        "organizers": [3],
+        "description": "Triduo de la Coronación Canónica de Nuestra Madre la Virgen de la Amargura. Misa solemne, Coronación Canónica y Renovación del Voto Concepcionista.",
+        "president": "Excmo. y Rvdmo. Sr. D. Mikel Garciandía Goñi, Obispo de Palencia",
+        "musicalAccompaniment": "Coro Regina Angelorum\nChristopher Slaski, órgano"
     }
 ]

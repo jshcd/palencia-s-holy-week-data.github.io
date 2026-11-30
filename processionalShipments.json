@@ -46,5 +46,29 @@
     "organizer": null,
     "description": "Procesión Jubilar del Tránsito\nRecorrido: [18:45] Iglesia de San Lázaro - Plaza de San Lázaro - Becerro de Bengoa - Colón - Joaquín Costa - Plazuela de la Sal - Plaza de San Francisco - [19:30] Atrio de San Francisco",
     "musicalEnsemble": null
+  },
+  {
+    "date": "2026-12-06T17:00:00+01:00",
+    "startTime": "17:00",
+    "place": 4,
+    "organizer": 3,
+    "description": "Traslado procesional de N. M. la Virgen de la Amargura desde su sede canónica hasta la S. I. Catedral.",
+    "musicalEnsemble": null
+  },
+  {
+    "date": "2026-12-07T17:00:00+01:00",
+    "startTime": "17:00",
+    "place": 1,
+    "organizer": 3,
+    "description": "Traslado procesional de las Advocaciones Marianas Coronadas de la provincia por la plaza de la Inmaculada con danzas, dulzaineros y pendones hasta la S. I. Catedral.",
+    "musicalEnsemble": null
+  },
+  {
+    "date": "2026-12-08T12:00:00+01:00",
+    "startTime": "12:00",
+    "place": 1,
+    "organizer": 3,
+    "description": "Procesión gloriosa de acción de gracias.",
+    "musicalEnsemble": null
   }
 ]
