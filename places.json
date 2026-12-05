@@ -180,5 +180,12 @@
 		"address": "Plaza de San Lázaro s/n",
 		"latitude": 42.0095379,
 		"longitude": -4.5298255
+ },
+ {
+		"id": 27,
+		"name": "Iglesia Parroquial de María Reina Inmaculada",
+		"address": "Plaza de San Juanillo s/n",
+		"latitude": 42.0161555,
+		"longitude": -4.5272668
 	}
 ]
