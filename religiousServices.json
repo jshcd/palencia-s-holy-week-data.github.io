@@ -1568,5 +1568,13 @@
         "description": "Triduo de la Coronación Canónica de Nuestra Madre la Virgen de la Amargura. Misa solemne, Coronación Canónica y Renovación del Voto Concepcionista.",
         "president": "Excmo. y Rvdmo. Sr. D. Mikel Garciandía Goñi, Obispo de Palencia",
         "musicalAccompaniment": "Coro Regina Angelorum\nChristopher Slaski, órgano"
+    },
+    {
+        "date": "2026-12-13T13:00:00+01:00",
+        "startTime": "13:00",
+        "category": "mass",
+        "place": 7,
+        "organizers": [9],
+        "description": "Santa Misa Dominical"
     }
 ]
