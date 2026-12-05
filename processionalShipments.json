@@ -68,7 +68,15 @@
     "startTime": "12:00",
     "place": 1,
     "organizer": 3,
-    "description": "Procesión gloriosa de acción de gracias.",
+    "description": "Procesión gloriosa de acción de gracias.\nRecorrido: [12:00] S. I. Catedral - Plaza de la Inmaculada - Árbol del Paraíso - Plaza del Cordón - San Marcos - Gil de Fuentes - Plaza de Isabel la Católica - La Cestilla - Mayor Principal - Plaza de León - Plaza de San Pablo - Capilla de Jesús Nazareno",
+    "musicalEnsemble": null
+  },
+  {
+    "date": "2026-12-18T20:00:00+01:00",
+    "startTime": "20:00",
+    "place": 7,
+    "organizer": 9,
+    "description": "Glorioso Traslado de María Santísima de la Esperanza hasta la Casa de Hermandad (Calle Árbol de Paraíso 7) donde se cantará la Salve.",
     "musicalEnsemble": null
   }
 ]
