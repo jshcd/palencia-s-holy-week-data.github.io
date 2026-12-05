@@ -1586,6 +1586,16 @@
         "description": "Solemne Triduo Glorioso en honor a María Santísima de la Esperanza.\nExposición del Santísimo, Lectura de la Palabra, Predicación, rezo del Santo Rosario, Bendición y Reserva."
     },
     {
+        "date": "2026-12-16T19:00:00+01:00",
+        "startTime": "19:00",
+        "category": "rosary",
+        "place": 27,
+        "organizers": [8],
+        "description": "Rosario junto a la Fraternidad de la Orden Franciscana Seglar. Retransmitido por Radio María.",
+        "president": null,
+        "musicalAccompaniment": null
+    },
+    {
         "date": "2026-12-16T19:30:00+01:00",
         "startTime": "19:30",
         "category": "triduum",
