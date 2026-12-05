@@ -254,5 +254,16 @@
         ],
         "place": 25,
         "organizers": [3]
+   },
+    {
+        "startTime": "2026-12-12T19:30:00.000Z",
+        "description": "Luz que acompaña. Concierto Solidario de Navidad de la Hermandad de Cofradías de Palencia a favor de la obra social de la propia hermandad.\nEntradas a 5€. Fila cero.\nVenta anticipada en cofradías penitenciales de Palencia y Librería Iglesias. Taquilla desde las 18h ese mismo día.",
+        "speakers": null,
+        "performers": [
+            "Camerata Vocal Bella Desconocida",
+            "Coral Regina Angelorum"
+        ],
+        "place": 7,
+        "organizers": null
     }
 ]
