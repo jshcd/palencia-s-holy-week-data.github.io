@@ -1576,5 +1576,29 @@
         "place": 7,
         "organizers": [9],
         "description": "Santa Misa Dominical"
+    },
+    {
+        "date": "2026-12-15T19:30:00+01:00",
+        "startTime": "19:30",
+        "category": "triduum",
+        "place": 7,
+        "organizers": [9],
+        "description": "Solemne Triduo Glorioso en honor a María Santísima de la Esperanza.\nExposición del Santísimo, Lectura de la Palabra, Predicación, rezo del Santo Rosario, Bendición y Reserva."
+    },
+    {
+        "date": "2026-12-16T19:30:00+01:00",
+        "startTime": "19:30",
+        "category": "triduum",
+        "place": 7,
+        "organizers": [9],
+        "description": "Solemne Triduo Glorioso en honor a María Santísima de la Esperanza.\nExposición del Santísimo, Lectura de la Palabra, Predicación, rezo del Santo Rosario, Bendición y Reserva."
+    },
+    {
+        "date": "2026-12-17T19:30:00+01:00",
+        "startTime": "19:30",
+        "category": "triduum",
+        "place": 7,
+        "organizers": [9],
+        "description": "Solemne Triduo Glorioso en honor a María Santísima de la Esperanza.\nExposición del Santísimo, Lectura de la Palabra, Predicación, rezo del Santo Rosario, Bendición y Reserva."
     }
 ]
