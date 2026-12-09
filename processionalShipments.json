@@ -78,5 +78,13 @@
     "organizer": 9,
     "description": "Glorioso Traslado de María Santísima de la Esperanza hasta la Casa de Hermandad (Calle Árbol de Paraíso 7) donde se cantará la Salve.",
     "musicalEnsemble": null
+  },
+  {
+    "date": "2027-01-09T20:00:00+01:00",
+    "startTime": "20:00",
+    "place": 9,
+    "organizer": 8,
+    "description": "Clausura del Año Jubilar Franciscano. Procesión claustral, Vía Franciscana y rito de clausura.",
+    "musicalEnsemble": null
   }
 ]

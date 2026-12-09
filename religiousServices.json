@@ -1612,6 +1612,14 @@
         "description": "Solemne Triduo Glorioso en honor a María Santísima de la Esperanza.\nExposición del Santísimo, Lectura de la Palabra, Predicación, rezo del Santo Rosario, Bendición y Reserva."
     },
     {
+        "date": "2026-12-18T10:00:00+01:00",
+        "startTime": "10:00",
+        "category": "floral-offering",
+        "place": 7,
+        "organizers": [9],
+        "description": "Ofrenda Floral en honor a María Santísima de la Esperanza. De 10:00 a 14:00h y de 17:00 a 19:00h."
+    },
+    {
         "date": "2026-12-18T19:00:00+01:00",
         "startTime": "19:00",
         "category": "mass",
