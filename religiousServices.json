@@ -1645,5 +1645,25 @@
         "description": "Veneración a San Juan Evangelista. De 11:30 a 14h y de 18 a 21h.",
         "president": null,
         "musicalAccompaniment": null
+    },
+    {
+        "date": "2026-12-27T19:10:00+01:00",
+        "startTime": "19:10",
+        "category": "rosary",
+        "place": 6,
+        "organizers": [5],
+        "description": "Santo Rosario",
+        "president": null,
+        "musicalAccompaniment": null
+    },
+    {
+        "date": "2026-12-27T19:30:00+01:00",
+        "startTime": "19:30",
+        "category": "mass",
+        "place": 6,
+        "organizers": [5],
+        "description": "Eucaristía en Honor a San Juan Evangelista. Participación Juvenil Cofrade.",
+        "president": null,
+        "musicalAccompaniment": null
     }
 ]
