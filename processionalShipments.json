@@ -80,6 +80,14 @@
     "musicalEnsemble": null
   },
   {
+    "date": "2026-12-27T20:10:00+01:00",
+    "startTime": "20:10",
+    "place": 6,
+    "organizer": 5,
+    "description": "Procesión en Honor a San Juan Evangelista.\nRecorrido: [20:10] Iglesia de Nuestra Señora de la Calle - Plaza de Isabel la Católica - Gil de Fuentes - San Marcos - Plaza del Cordón - Árbol del Paraíso - Santo San Pedro - Mayor Antigua - Sede Social de la Cofradía del Santísimo Cristo de la Misericordia",
+    "musicalEnsemble": null
+  },
+  {
     "date": "2027-01-09T20:00:00+01:00",
     "startTime": "20:00",
     "place": 9,
